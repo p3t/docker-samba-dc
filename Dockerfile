@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.label-schema.name="Samba AD DC" \
       org.label-schema.description="Docker image for Samba 4 DC on Alpine Linux." \
